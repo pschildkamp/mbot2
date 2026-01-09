@@ -90,6 +90,8 @@ image:assignment1/rightindicator.png[Direction indicator Right]
 === Merge parts
 You now have three parts on the worksheet. You can now click the two blocks of the left and right direction indicator together and then place the whole thing in the main loop, the _'repeat until...'_ block
 
+WARNING: Note: The green block image:block/ultrasonic_turn_off.png[] from the left indicator needs to be moved below the  _'repeat-until'_ block. 
+
 === Result
 
 image:assignment1/endresult.png[]

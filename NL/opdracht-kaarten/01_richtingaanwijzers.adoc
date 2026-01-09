@@ -79,7 +79,7 @@ Maak nu het stukje programma voor de rechter richtingaanwijzer. Dat is bijna het
 ====
 Je kunt de linker richtingaanwijzer ook kopiëren en de kopie aanpassen om de rechter richtingaanwijzer te maken:
 
-Klik met de _rechtermuisknop_ op het _'als-dan'_ blok en kies dan _"Kopiëren"_. De kopie hangt nu aan je muis. Beweeg een stukje naar beneden en klik nu met de _linkermuisknop_  om de kopie los te laten. Maak de aanpassingen die nodig zijn.
+Klik met de _rechtermuisknop_ op het _'als-dan'_ blok en kies dan _"Kopiëren"_. De kopie hangt nu aan je muis. Beweeg een stukje naar beneden en klik nu met de _linkermuisknop_  om de kopie los te laten. Maak de aanpassingen die nodig zijn. 
 
 ====
 
@@ -91,8 +91,9 @@ image:opdracht1/richting-rechts.png[Richtingaanwijzer Rechts]
 <<<
 
 === Onderdelen samenvoegen
-Je hebt nu drie onderdelen op werkblad. Je kunt nu de twee blokken van de linker- en rechter richtingaanwijzer aan elkaar klikken en dan het geheel in de hoofdlus
-plaatsen, het _'herhaal tot...'_ blok
+Je hebt nu drie onderdelen op werkblad. Je kunt nu de twee blokken van de linker- en rechter richtingaanwijzer aan elkaar klikken en dan het geheel in de hoofdlus plaatsen, het _'herhaal tot...'_ blok.
+
+WARNING: Let op: Het groene blokje image:blokje/ultrasone_schakel_uit.png[] van de linker richtingaanwijzer moet je nog wel even verplaatsen tot onder het _'herhaal-tot'_ blokje. 
 
 === Resultaat
 
